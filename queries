@@ -1,0 +1,21 @@
+7.docker build -t python-demo
+7.docker run python-demo
+8.kubectl version --client 
+8/kubectl cluster --info
+8.kubectl get nodes
+9.kubectl apply -f job.yaml
+9.kubectl get pods
+9.kubectl logs python -demo-jon-kd4gb(you will this name in  above command)
+6.mkdir docker-name
+cd docker-name
+docker run -d --name demo busybox sh -c "white tru ;do echo hello ,sleep 5,done"
+docker ps
+echo "welcome to docker "> sample.txt
+docker container cp sample.txt demo:/tmp/sample.txt
+docker exec demo cat/tmp/sample.txt
+docker conatiner cp demo :/etc/group
+docker container inspect demo
+docker container export demo>demo-backuptar
+docker stop demo
+docker ps
+docker ps -a
